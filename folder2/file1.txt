@@ -1,0 +1,1 @@
+This is the second branch where we add content to folder2
